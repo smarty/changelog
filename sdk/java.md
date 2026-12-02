@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [7.5.0] - 2026-12-02
+- Fixed a crash on Android below API level 34, present since 5.1.0. The SDK now uses Jackson 2.x (`com.fasterxml.jackson.core:jackson-databind`) instead of Jackson 3.x (`tools.jackson.core:jackson-databind`), which requires API level 34. Android API level 26 or later is supported.
+  - Request payloads and response parsing are unchanged.
+  - A malformed response body now throws an `IOException` (Jackson 2's `JsonProcessingException`) instead of the unchecked `tools.jackson.core.JacksonException`.
+  - Projects that used Jackson 3 classes through the SDK's transitive dependency must now declare that dependency themselves.
+- us-zipcode-api
+  - Fixed batch requests sending `inputId` instead of `input_id`.
+
 ## [7.4.0] - 2026-10-29
 - international-postal-code
   - Added `max_results` and `language` lookup parameters
