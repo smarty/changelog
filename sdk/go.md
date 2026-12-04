@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.3.0] - 2026-12-03
+- international-street-api
+  - Added the `SmartyKey` field to candidate `Metadata`, read from `metadata.smarty_key`. Request it with `FeatureSmartyKey`, which requires `Geocode` to be `true`.
+  - **Breaking:** `Lookup.Features` changed from `string` to `[]Feature`. Replace a comma-separated string with a slice of the new constants: `FeatureOccupantUse`, `FeatureGeocodeClassification`, `FeatureGeocodePrecisionEnhanced`, and `FeatureSmartyKey`.
+- us-enrichment-api
+  - **Breaking:** `Lookup.Features` changed from `string` to `[]Feature`. Replace `"financial"` with `[]Feature{FeatureFinancial}`.
+- In both APIs, feature entries are joined with commas, surrounding whitespace is trimmed, and empty entries are skipped. The `features` parameter is omitted when no entries remain.
+
 ## [2.2.0] - 2026-10-29
 - international-postal-code
   - Added `max_results` and `language` lookup parameters
