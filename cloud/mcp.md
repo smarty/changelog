@@ -27,7 +27,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ### CHANGED
 - Code maintenance and upstream dependency updates.
 
-## 1.11.0 = 2026-11-10
+## 1.11.0 - 2026-11-10
 
 ### CHANGED
 - Upgraded to latest smarty go-sdk.
