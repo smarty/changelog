@@ -3,6 +3,30 @@
 All notable changes to the Smarty MCP Server will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+## 1.13.1 - 2026-11-24
+
+### FIXED
+- `US_Address_Bulk` returns an empty candidates list for an address with no match.
+
+## 1.13.0 - 2026-11-24
+
+### ADDED
+- Tool annotations on every tool.
+
+### CHANGED
+- Most clients now ask for approval before a bulk lookup.
+
+### FIXED
+- Lookups that find no results now return a response that agrees with the tool output schema.
+
+## 1.12.0 - 2026-11-20
+
+### ADDED
+- Support for OAuth sign-in with a Smarty account. Secret-key authentication does not change.
+
+### CHANGED
+- Code maintenance and upstream dependency updates.
+
 ## 1.11.0 = 2026-11-10
 
 ### CHANGED
