@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [11.4.1] - 2026-12-09
+- Fixed a crash when the API returned an empty or malformed response body. These now return `false` with an `NSError` (`ObjectInvalidTypeError`) instead of crashing.
+  - us-autocomplete-api
+  - us-autocomplete-pro-api
+  - us-extract-api
+    - A response missing `meta` or `addresses` now yields `nil` for `metadata` or `addresses` on `USExtractResult` instead of empty defaults, matching US Autocomplete Pro.
+
 ## [11.4.0] - 2026-10-29
 - international-postal-code
   - Added `max_results` and `language` lookup parameters
