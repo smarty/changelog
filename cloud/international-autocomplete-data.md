@@ -3,7 +3,10 @@
 All notable changes to the International Autocomplete Data will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
-## 2026.10.A - 2026-11-11
+## 2026.12.B - 2026-12-14
+- Updated NLD data for December
+
+## 2026.11.A - 2026-11-11
 - Updated NLD data for November
 
 ## 2026.10.A - 2026-10-09
@@ -67,7 +70,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## 2025.03.A - 2025-03-10
 - Updated NLD data for March
-
 
 ## 2025.02.A - 2025-02-13
 - Introduced data and search engine for NLD (Netherlands)
