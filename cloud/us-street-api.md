@@ -4,6 +4,40 @@ All notable changes to the US Street Address API will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 5.21.7 - 2026-12-15
+
+### Changed
+- Improved matching for highway-style addresses. Many highways have multiple valid names and abbreviations, so matching is now more flexible to support this.
+
+### Examples
+
+Input: `4925 HIGHWAY-78 PELL CITY AL 35128`
+
+Old:
+```
+delivery_line_1: 4925 Highway 78
+last_line: Pell City AL 35125
+enhanced_match: none
+```
+
+New:
+```
+delivery_line_1: 4925 US Highway 78
+last_line: Pell City AL 35128-4903
+enhanced_match: postal-match
+```
+
+Input: `1801 AR-69 Trumann AR 72472`
+
+Old: No Match
+
+New:
+```
+delivery_line_1: 1801 Highway 69 Blvd
+last_line: Trumann AR 72472-2026
+enhanced_match: postal-match
+```
+
 ## 5.21.6 - 2026-12-02
 
 ### Changed
