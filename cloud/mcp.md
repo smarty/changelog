@@ -3,6 +3,16 @@
 All notable changes to the Smarty MCP Server will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+## 1.15.0 - 2026-12-16
+
+### ADDED
+- A client can connect and list the tools with no credential. The `initialize`, `notifications/initialized`, `server/discover`, and `tools/list` methods do not require a credential. All other methods, which include every tool call, still require one.
+
+### CHANGED
+- With OAuth sign-in, the server sends the `401` sign-in challenge on the first request that needs a credential (normally the first tool call), not at connect time.
+- The server limits requests that have no credential by the address of the client.
+- A `GET` or `DELETE` request that has no credential gets HTTP `405` with `Allow: POST`.
+
 ## 1.14.0 - 2026-12-10
 
 ### ADDED
